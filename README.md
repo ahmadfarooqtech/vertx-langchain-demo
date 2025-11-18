@@ -4,17 +4,22 @@ This is a simple Java project demonstrating how to use **DeepSeek** with **LangC
 
 ---
 
-## 📦 Requirements
+## Requirements
 
-- Java 17+  
-- Maven  
-- DeepSeek API key  
+- Java 17+
+- Maven
+- DeepSeek API key
 
 ---
 
+## Usage
 
 ```bash
 export DEEPSEEK_API_KEY="your_deepseek_api_key"
+```
+
+```bash
+java -jar ./target/vertx-langchain-demo-1.0.0.jar
 ```
 
 ```bash
